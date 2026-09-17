@@ -1,0 +1,11 @@
+{
+  "core": "WordPress/WordPress#6.7.4",
+  "phpVersion": "8.1",
+  "port": 8895,
+  "testsPort": 8896,
+  "plugins": [
+    "https://github.com/Automattic/remote-data-blocks/releases/download/v1.8.0/remote-data-blocks.zip",
+    "."
+  ],
+  "config": { "WP_DEBUG": true, "WP_DEBUG_DISPLAY": true }
+}

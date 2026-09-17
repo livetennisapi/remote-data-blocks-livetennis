@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<ruleset name="Live Tennis Remote Data Blocks">
+  <file>remote-data-blocks-livetennis.php</file>
+  <file>inc</file>
+  <arg name="extensions" value="php"/>
+  <rule ref="WordPress-Core">
+    <exclude name="Universal.Arrays.DisallowShortArraySyntax"/>
+    <exclude name="WordPress.Files.FileName"/>
+  </rule>
+</ruleset>

@@ -9,5 +9,12 @@
     "test:multisite": "wp-env run tests-cli --env-cwd=wp-content/plugins/remote-data-blocks-livetennis env WP_MULTISITE=1 vendor/bin/phpunit",
     "zip": "python3 bin/package.py"
   },
-  "devDependencies": { "@wordpress/env": "11.10.0" }
+  "devDependencies": {
+    "@wordpress/env": "12.4.1"
+  },
+  "overrides": {
+    "@wp-playground/cli": {
+      "express": "4.22.3"
+    }
+  }
 }

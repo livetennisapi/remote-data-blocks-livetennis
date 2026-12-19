@@ -63,7 +63,7 @@ separate from the API request limit.
 
 ## Development and verification
 
-Install Composer, Node.js 20+ and Docker with Compose, then run:
+Install Composer, Node.js 22.13+ and Docker with Compose, then run:
 
 ```sh
 composer install
